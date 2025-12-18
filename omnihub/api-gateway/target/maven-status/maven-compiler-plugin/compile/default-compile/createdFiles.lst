@@ -1,0 +1,5 @@
+com\omnihub\gateway\filter\JwtAuthenticationFilter.class
+com\omnihub\gateway\ApiGatewayApplication.class
+com\omnihub\gateway\filter\JwtAuthenticationFilter$Config.class
+com\omnihub\gateway\config\CorsConfig.class
+com\omnihub\gateway\util\JwtUtil.class

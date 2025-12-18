@@ -1,0 +1,18 @@
+# Common configuration for all services
+
+# JWT Configuration
+jwt:
+  secret: ${JWT_SECRET:omnihub-super-secret-key-change-in-production-minimum-256-bits}
+  expiration: 900000  # 15 minutes in milliseconds
+  refresh-expiration: 604800000  # 7 days in milliseconds
+
+# Kafka Topics
+kafka:
+  topics:
+    user-events: user-events
+    organization-events: organization-events
+    repository-events: repository-events
+    versioning-events: versioning-events
+    pullrequest-events: pullrequest-events
+    notification-events: notification-events
+    audit-events: audit-events

@@ -1,0 +1,12 @@
+main\java\com\omnihub\user\entity\OrganizationMember.class
+main\java\com\omnihub\user\entity\Role.class
+main\java\com\omnihub\user\entity\Team.class
+main\java\com\omnihub\user\entity\TeamMember.class
+main\java\com\omnihub\user\UserServiceApplication.class
+main\java\com\omnihub\user\entity\Organization$OrganizationBuilder.class
+main\java\com\omnihub\user\entity\OrganizationMember$OrganizationMemberBuilder.class
+main\java\com\omnihub\user\entity\Organization.class
+main\java\com\omnihub\user\entity\User$UserBuilder.class
+main\java\com\omnihub\user\entity\Team$TeamBuilder.class
+main\java\com\omnihub\user\entity\TeamMember$TeamMemberBuilder.class
+main\java\com\omnihub\user\entity\User.class
